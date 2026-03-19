@@ -1,13 +1,16 @@
 # SK7 AtmosVision Agent
 
-#### A Python-based AI agent that provides **real-time weather, local time, and AI-generated portraits** for a specific city using Hugging Face models and tool-assisted reasoning.
+<img src="https://github.com/user-attachments/assets/81ce071e-d8dc-4115-860e-a40f3861e10d" 
+     alt="sk7_atmosvision_output" 
+     style="border: 7px solid #000; border-radius: 8px;" 
+     width="900"/>
 ---
 ## 🧩 Features
 
 - **Basic LLM agent:** Responds to general prompts.  
 - **Custom Weather Agent:** Provides city-specific weather, local time, and a generated AI portrait.  
 - **Tool-assisted reasoning:** Extracts city info and calls external APIs automatically.  
-- **Interactive UI:** Uses Gradio for simple text-based interaction.  
+- **Interactive UI:** Uses Gradio for simple text-based interaction - exclusive for weather agent alone.  
 ---
 ## ⚡ Custom Weather Agent Workflow
 
